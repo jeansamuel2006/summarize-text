@@ -11,7 +11,7 @@ def summarize_text(text):
 
     payload = {
         "model": "deepseek-r1",
-        "prompt": f"Summarize the following text in **3 bullet points**:\n\n{text}",
+        "prompt": f"Summarize the following text in **10 bullet points**:\n\n{text}",
         "stream": False
     }
 
